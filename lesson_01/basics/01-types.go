@@ -291,16 +291,6 @@ func pointerPass(num *int) {
 	fmt.Printf("  函数内修改后: %d\n", *num)
 }
 
-func main() {
-	// basicTypesDemo()
-	// arrayDemo()
-	// sliceDemo()
-	// mapDemo()
-	pointerDemo()
-
-	// demonstrateSliceGrowth()
-}
-
 func demonstrateSliceGrowth() {
 	var s []int
 	fmt.Println("开始扩容演示：")
@@ -319,4 +309,14 @@ func demonstrateSliceGrowth() {
 				i, len(s), cap(s))
 		}
 	}
+}
+
+func main() {
+	// basicTypesDemo()
+	// arrayDemo()
+	// sliceDemo()
+	// mapDemo()
+	pointerDemo()
+
+	// demonstrateSliceGrowth()
 }
